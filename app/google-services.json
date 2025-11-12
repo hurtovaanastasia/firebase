@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "525039738837",
+    "firebase_url": "https://studentauthapp-e30d8-default-rtdb.firebaseio.com",
+    "project_id": "studentauthapp-e30d8",
+    "storage_bucket": "studentauthapp-e30d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525039738837:android:bd2cd6c6447a0d3cbe275c",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4PG0N4-OMY6gm6-VweNRD0xkycQG8y1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
